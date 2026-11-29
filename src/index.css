@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Young+Serif&display=swap');
+
+:root {
+  color-scheme: light;
+  --chalk: #F3F5F8;
+  --paper: #FFFFFF;
+  --stem: #172B46;
+  --stem-soft: #5B6B80;
+  --tagline: #477BAA;
+  --peony: #B99A62;
+  --marigold: #B99A62;
+  --line: rgba(23, 43, 70, 0.14);
+  --serif: 'Young Serif', Georgia, serif;
+  --sans: 'Instrument Sans', system-ui, sans-serif;
+  font-family: var(--sans);
+  line-height: 1.55;
+  color: var(--stem);
+  background: var(--chalk);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-height: 100vh; background: var(--chalk); color: var(--stem); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.15; margin: 0; }
+p { margin: 0; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+:focus-visible { outline: 3px solid var(--tagline); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
